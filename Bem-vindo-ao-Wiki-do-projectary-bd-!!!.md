@@ -8,8 +8,49 @@ Muito simples o sistema de Base de Dados é documentado aqui em linguagem simple
  
 Existe já uma imagem do modelo ou diagrama da base de dados "projectary" em **projectary-bd_layout2.png**. Aconselho que abram o ficheiro e intrepretem o que lá se encontra com a auxilio deste Wiki.
 
-Ou seja numa fase inicial devem olhara para o **projectary-bd_layout2.png** em conjunto com este Wiki. Como poderás ver tens diversas páginas de documentação
+Ou seja numa fase inicial devem olhara para o **projectary-bd_layout2.png** em conjunto com este Wiki. 
 
-**Força** dá uma olhada no que já existe documentado...
+**Força AINDA ESTAS COMIGO !!! ABRE O projectary-bd layout2.png **
+
+
+
+**AINDA AI ABRE O projectary-bd layout2.png !!!**
+
+
+
+
+## Mão na massa
+
+Como podes ver **projectary-bd layout2.png** tens uma base de dados com imensas tabelas!!!
+
+Na verdade são 21 tabelas, mas não te assustes, isto tudo esmiuçado não passa de papinha feita se me acompanhares. 
+
+Primeiras coisas primeiro. 
+
+Tens utilizadores certo?
+
+Então, esses utilizadores estão representados em users. Mas também estão representados em student, teacher e admin.
+Ou seja um utilizador pode representar diferentes papeis em diferentes contextos. 
+
+Ou seja aqui o teu utilizador é uma entidade livre é uma entidade que pode desenpenhar qualquer papel estudante, professor, administrador (ou visitante).
+
+** Ainda ai estas???**
+
+Olha repara-me por exemplo no groupentity, é o agregar de vários utilizadores esses utilizadores com várias papeis representados entre si formam o conjunto de pessoas que são necessárias para construir o projecto. 
+
+Agora repara numa coisa volta por favor ao teu **projectary-bd layout2.png** ...
+
+**Repara** que tens todas e estas tabelas incluindo até a tabela **project** (para projectos) estão todas ligadas á tabela entity a tabela **entity** a tabela **entity** é a **novidade** das bases de dados convencionais que tens vindo a ver até agora.
+
+
+## Entity o que aporta aprender e memorizar
+
+### O Conector de todas as tabelas 
+
+Tu que estavas habitado a lenga, lenga antiguinha de á e tal um _Uma Caixa_ está para várias _Batatas_ . Ou como já deves ter ouvido um várias _Compras_ tem variados _Artigo_ . Funciona mas o **core deste modelo** está centrado na **entity** . 
+
+### Gestor de versões
+
+A **entity** é como uma _foto_ ou um _estado_ se queiras da tua base dados. Confuso c
 
 
