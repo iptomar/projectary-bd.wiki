@@ -34,7 +34,7 @@ Ou seja um utilizador pode representar diferentes papeis em diferentes contextos
 
 Ou seja aqui o teu utilizador é uma entidade livre é uma entidade que pode desenpenhar qualquer papel estudante, professor, administrador (ou visitante).
 
-** Ainda ai estas???**
+**Ainda ai estas ???** 
 
 Olha repara-me por exemplo no groupentity, é o agregar de vários utilizadores esses utilizadores com várias papeis representados entre si formam o conjunto de pessoas que são necessárias para construir o projecto. 
 
