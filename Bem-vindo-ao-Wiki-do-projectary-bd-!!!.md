@@ -51,6 +51,40 @@ Tu que estavas habitado a lenga, lenga antiguinha de á e tal um _Uma Caixa_ est
 
 ### Gestor de versões
 
-A **entity** é como uma _foto_ ou um _estado_ se queiras da tua base dados. Confuso c
+A **entity** é como uma _foto_ ou um _estado_ se queiras da tua base dados. Confuso???
+
+Pensa em situações **esquesitas** e **caricatas** do género: 
+
+Ah e tal e se um aluno for noutra dada circunstancia professor?
+
+Ou, se um projecto tiver professores de escolas diferentes?
+
+**UPS!!!** 
+
+Os métodos que tu conhecias de um para vários, ou vários para vários ou um para um, deixam de fazer sentido aqui. Se pensares bem a sua implementação é mais **complexa** e **dificil intrepretacao** .
+
+### Paulo trás-nos implementa a novidade
+
+A novidade tecnologica que o **Paulo** implementou a **entity** permite que tu comeces a pensar na tua base de dados a partir das tuas tabelas fundamentais como project, users, student, teacher, admin, application (canditatura), grouppentity, etc; todas conectadas a **entity**.
+
+### Simplifica !!! 
+
+A entity permite coisas do genero, ora deixa-me cá perguntar a minha base de dados quais são todas as entidades com que um utilizador se relaciona directamente... se for um aluno talvez o projecto em que esteve envolvido, os seus colegas, os professor que o orientaram.
+
+**E se se for um professor???*** em quantos projectos já teve envolvido???
+
+Para isso pesquisa-se por exemplo no campo de entidade da tabela **groupentity** quantas vezes a entidade professor aparece referenciada....
+
+
+### Pensa diferente
+
+Agora as outras páginas que vais encontras neste Wiki vão descrever em detalhe o funcionamento de cada tabela e procedimentos por agora...
+
+02-04-2017
+
+### Duvidas são bem vindas
+
+
+
 
 
