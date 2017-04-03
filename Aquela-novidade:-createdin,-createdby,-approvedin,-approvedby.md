@@ -9,4 +9,4 @@ O mesmo acontece para as variáveis approvedin e approvedby.
 
 ### xptoin e xptoby
 
-Ou seja quando tens uma variável acabada em **in** esta é meramente uma data, quando tens uma variável acabada em **by** é referene á pessoa que criou essa mesma tabela.
+Ou seja quando tens uma variável acabada em **in** esta é meramente uma data, quando tens uma variável acabada em **by** é referente á pessoa que criou essa mesma tabela.
