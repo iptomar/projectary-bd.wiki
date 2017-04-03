@@ -2,6 +2,11 @@
 
 Aqui os teus papeis sao desempenhados como estudante, docente e docente responsável conhecido como admin (no caso de ser visitante a variável active é colocada a false). Esses mesmos papeis são representados com auxilio as tabelas **student**, **teacher** e **admin**. O teu utilizador pode assim desempenhar vários papeis conforme a situação o user estará relacionado com uma entidade diferente.
 
+## Student, Teacher e Admin
+### A tua forma de categorizar os teus users
+
+Estas classes servem exclusivamente para esclarecer as classes dos teus utilizadores.
+
 ## GroupEntity
 ### O que acontece quando juntas um ou mais alunos, um docente (orientador) e um docente responsável
 
