@@ -5,7 +5,7 @@ Aqui os teus papeis sao desempenhados como estudante, docente e docente respons√
 ## Student, Teacher e Admin
 ### A tua forma de categorizar os teus users
 
-Estas classes servem exclusivamente para esclarecer as classes dos teus utilizadores.
+Estas classes servem exclusivamente para esclarecer os **papeis** desempenhados pelos teus **users**.
 
 ## GroupEntity
 ### O que acontece quando juntas um ou mais alunos, um docente (orientador) e um docente respons√°vel
