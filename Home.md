@@ -1,1 +1,1 @@
-# Vai ler to Bem Vindo ao Wiki do projectary-bd! ---->>>
+# Vai ler o Bem Vindo ao Wiki do projectary-bd! ---->>>
