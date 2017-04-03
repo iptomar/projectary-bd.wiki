@@ -1,6 +1,6 @@
 # Ok todos os projectos com utilizadores tem papeis certo?
 
-Aqui os teus papeis sao desempenhados como estudante, docente e docente responsável conhecido como admin (no caso de ser visitante a variável active é colocada a false). Esses mesmos papeis são representados com auxilio as tabelas student, teacher e admin. O teu utilizador pode assim desempenhar vários papeis conforme a situação o user estará relacionado com uma entidade diferente.
+Aqui os teus papeis sao desempenhados como estudante, docente e docente responsável conhecido como admin (no caso de ser visitante a variável active é colocada a false). Esses mesmos papeis são representados com auxilio as tabelas **student**, **teacher** e **admin**. O teu utilizador pode assim desempenhar vários papeis conforme a situação o user estará relacionado com uma entidade diferente.
 
 ## GroupEntity
 ### O que acontece quando juntas um ou mais alunos, um docente (orientador) e um docente responsável
