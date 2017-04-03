@@ -20,3 +20,5 @@ Esta tabela relaciona um grupo de pessoas com um projecto. Sempre que um project
 Sim pode acontecer por vezes diversos grupos (**groupentity**) podem estar a trabalhar no mesmo projecto. Por isso tens a tabela **projectgroup** que te permite relacionar diversos grupos **groupentity** com um só projecto **project** através do **projectgroup**.
 
 # ProjectWeb
+
+Esta tabela tem uma e uma só função defenir se um projecto está ou não visivél na web. Caso seja criada uma tabela **projectweb** para um determinado projecto **project**, significa então que se projecto vai ser disponibilizado na internet.
